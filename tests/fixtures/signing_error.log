@@ -1,0 +1,7 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild archive -project MyApp.xcodeproj -scheme MyApp
+
+/tmp/work/MyApp/MyApp.xcodeproj: error: Signing for "MyApp" requires a development team. Select a development team in the Signing & Capabilities editor. (in target 'MyApp' from project 'MyApp')
+/tmp/work/MyApp/MyApp.xcodeproj: error: No profiles for 'com.example.MyApp' were found: Xcode couldn't find any iOS App Development provisioning profiles matching 'com.example.MyApp'. (in target 'MyApp' from project 'MyApp')
+Code Signing Error: Provisioning profile "iOS Team Provisioning Profile: com.example.MyApp" doesn't include signing certificate "Apple Development: Example Developer (ABCDE12345)".
+** ARCHIVE FAILED **

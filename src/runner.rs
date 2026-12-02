@@ -42,7 +42,8 @@ pub fn run_xcodebuild(
     let child_pid = Arc::new(AtomicI32::new(child.id() as i32));
     let forwarded_signal = Arc::new(AtomicI32::new(0));
 
-    let signal_guard = SignalForwarder::start(Arc::clone(&child_pid), Arc::clone(&forwarded_signal));
+    let signal_guard =
+        SignalForwarder::start(Arc::clone(&child_pid), Arc::clone(&forwarded_signal));
 
     let mut parser = LogParser::new(tail_limit);
     let mut buf_reader = BufReader::new(reader);

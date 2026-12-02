@@ -1,0 +1,10 @@
+Test Suite 'All tests' started at 2026-12-02 10:30:00.000.
+Test Case '-[PassTests testOne]' started.
+Test Case '-[PassTests testOne]' passed (0.002 seconds).
+Test Case '-[PassTests testTwo]' started.
+Test Case '-[PassTests testTwo]' passed (0.003 seconds).
+Test Case '-[PassTests testSkip]' started.
+Test Case '-[PassTests testSkip]' skipped (0.001 seconds).
+Test session results, code coverage, and logs:
+	/tmp/work/DerivedData/Logs/Test/Pass.xcresult
+** TEST SUCCEEDED **

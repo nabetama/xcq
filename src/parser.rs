@@ -171,8 +171,10 @@ static SWIFT_TESTING_FAILED_RE: LazyLock<Regex> = LazyLock::new(|| {
 });
 
 static SWIFT_TESTING_PASSED_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r#"^[✔✓]\s+Test\s+"([^"]+)"(?:\s+\([^)]*\))?\s+passed after\s+[\d.]+\s+seconds?\.?$"#)
-        .expect("valid regex")
+    Regex::new(
+        r#"^[✔✓]\s+Test\s+"([^"]+)"(?:\s+\([^)]*\))?\s+passed after\s+[\d.]+\s+seconds?\.?$"#,
+    )
+    .expect("valid regex")
 });
 
 static SWIFT_TESTING_SKIPPED_RE: LazyLock<Regex> = LazyLock::new(|| {
@@ -192,7 +194,7 @@ static LOCATED_ERROR_RE: LazyLock<Regex> =
 
 static TOOL_ERROR_RE: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(
-        r"^(?:error:|xcodebuild: error:|clang(?:\+\+)?: error:|swiftc?: error:|Code Signing Error:|ld: (?:error:|symbol\(s\) not found|library not found|framework not found|file not found|undefined symbols)|Undefined symbols for architecture |[A-Za-z0-9_.-]+: error: )",
+        r"^(?:error:|xcodebuild: error:|clang(?:\+\+)?: error:|swiftc?: error:|Code Signing Error:|ld: (?:error:|symbol\(s\) not found|library not found|framework not found|file not found|undefined symbols)|Undefined symbols for architecture |[A-Za-z0-9_./-]+: error: )",
     )
     .expect("valid regex")
 });
@@ -201,7 +203,7 @@ static LOCATED_WARNING_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"^.+?:\d+(?::\d+)?: warning: .+$").expect("valid regex"));
 
 static TOOL_WARNING_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"^(?:warning:|[A-Za-z0-9_.-]+: warning: )").expect("valid regex")
+    Regex::new(r"^(?:warning:|[A-Za-z0-9_./-]+: warning: )").expect("valid regex")
 });
 
 // Hint patterns
@@ -225,8 +227,9 @@ static HINT_SIGNING_RE: LazyLock<Regex> = LazyLock::new(|| {
     .expect("valid regex")
 });
 
-static HINT_SIM_BOOT_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"Unable to boot the Simulator|Failed to boot").expect("valid regex"));
+static HINT_SIM_BOOT_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"Unable to boot the Simulator|Failed to boot").expect("valid regex")
+});
 
 static HINT_DEST_NOT_FOUND_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"Unable to find a destination matching").expect("valid regex"));
@@ -439,13 +442,16 @@ impl LogParser {
     }
 
     fn record_pending_issue(&mut self, test_id: String, location: Option<String>, message: String) {
-        let entry = self.pending_issues.entry(test_id.clone()).or_insert_with(|| {
-            self.pending_order.push(test_id);
-            PendingIssue {
-                location: None,
-                messages: Vec::new(),
-            }
-        });
+        let entry = self
+            .pending_issues
+            .entry(test_id.clone())
+            .or_insert_with(|| {
+                self.pending_order.push(test_id);
+                PendingIssue {
+                    location: None,
+                    messages: Vec::new(),
+                }
+            });
         if entry.location.is_none() {
             entry.location = location;
         }

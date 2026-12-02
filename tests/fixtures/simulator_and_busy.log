@@ -1,0 +1,6 @@
+2026-12-02 10:20:00.123 xcodebuild[2222:3333] Writing error result bundle to /tmp/work/Logs/SimFail.xcresult
+xcodebuild: error: Unable to find a destination matching the provided destination specifier:
+		{ platform:iOS Simulator, name:iPhone 99 }
+Unable to boot the Simulator.
+Device is busy (Busy (preflight checks))
+** TEST FAILED **

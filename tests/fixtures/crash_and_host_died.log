@@ -1,0 +1,7 @@
+Test Suite 'All tests' started at 2026-12-02 10:10:00.000.
+Test Case '-[CrashTests testExplode]' started.
+2026-12-02 10:10:01.123 xcodebuild[9999:1111] [MT] IDETestOperationsObserverDebug: Test host MyApp.app (12345) died
+Restarting after unexpected exit, crash, or test timeout in -[CrashTests testExplode]; summary will include totals from previous launches.
+Crash: MyApp (12345) EXC_BAD_ACCESS (SIGSEGV)
+Early unexpected exit, operation never finished bootstrapping - no restart will be attempted.
+** TEST FAILED **

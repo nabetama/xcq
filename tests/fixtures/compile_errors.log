@@ -1,0 +1,33 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild build -project MyApp.xcodeproj -scheme MyApp
+
+CompileSwift normal arm64 /tmp/work/MyApp/Sources/Feature.swift
+/tmp/work/MyApp/Sources/Feature.swift:10:5: error: cannot find 'alpha01' in scope
+/tmp/work/MyApp/Sources/Feature.swift:10:5: error: cannot find 'alpha01' in scope
+/tmp/work/MyApp/Sources/Feature.swift:11:5: error: cannot find 'alpha02' in scope
+/tmp/work/MyApp/Sources/Feature.swift:12:5: error: cannot find 'alpha03' in scope
+/tmp/work/MyApp/Sources/Feature.swift:13:5: error: cannot find 'alpha04' in scope
+/tmp/work/MyApp/Sources/Feature.swift:14:5: error: cannot find 'alpha05' in scope
+/tmp/work/MyApp/Sources/Feature.swift:15:5: error: cannot find 'alpha06' in scope
+/tmp/work/MyApp/Sources/Feature.swift:16:5: error: cannot find 'alpha07' in scope
+/tmp/work/MyApp/Sources/Feature.swift:17:5: error: cannot find 'alpha08' in scope
+/tmp/work/MyApp/Sources/Feature.swift:18:5: error: cannot find 'alpha09' in scope
+/tmp/work/MyApp/Sources/Feature.swift:19:5: error: cannot find 'alpha10' in scope
+/tmp/work/MyApp/Sources/Feature.swift:20:5: error: cannot find 'alpha11' in scope
+/tmp/work/MyApp/Sources/Feature.swift:21:5: error: cannot find 'alpha12' in scope
+/tmp/work/MyApp/Sources/Feature.swift:22:5: error: cannot find 'alpha13' in scope
+/tmp/work/MyApp/Sources/Feature.swift:23:5: error: cannot find 'alpha14' in scope
+/tmp/work/MyApp/Sources/Feature.swift:24:5: error: cannot find 'alpha15' in scope
+/tmp/work/MyApp/Sources/Feature.swift:25:5: error: cannot find 'alpha16' in scope
+/tmp/work/MyApp/Sources/Feature.swift:26:5: error: cannot find 'alpha17' in scope
+/tmp/work/MyApp/Sources/Feature.swift:27:5: error: cannot find 'alpha18' in scope
+/tmp/work/MyApp/Sources/Feature.swift:28:5: error: cannot find 'alpha19' in scope
+/tmp/work/MyApp/Sources/Feature.swift:29:5: error: cannot find 'alpha20' in scope
+/tmp/work/MyApp/Sources/Feature.swift:30:5: error: cannot find 'alpha21' in scope
+/tmp/work/MyApp/Sources/Feature.swift:31:5: error: cannot find 'alpha22' in scope
+Undefined symbols for architecture arm64:
+  "_missing_symbol", referenced from:
+      _main in main.o
+ld: symbol(s) not found for architecture arm64
+clang: error: linker command failed with exit code 1 (use -v to see invocation)
+** BUILD FAILED **

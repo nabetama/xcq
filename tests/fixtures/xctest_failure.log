@@ -1,0 +1,20 @@
+Test Suite 'All tests' started at 2026-12-02 10:00:00.000.
+Test Suite 'MyAppTests.xctest' started at 2026-12-02 10:00:00.001.
+Test Suite 'FooTests' started at 2026-12-02 10:00:00.002.
+Test Case '-[FooTests testAlpha]' started.
+Test Case '-[FooTests testAlpha]' passed (0.004 seconds).
+Test Case '-[FooTests testBar]' started.
+/tmp/work/MyApp/Tests/FooTests.swift:42: error: -[FooTests testBar] : XCTAssertEqual failed: ("1") is not equal to ("2")
+Test Case '-[FooTests testBar]' failed (0.012 seconds).
+Test Case '-[FooTests testSkipped]' started.
+Test Case '-[FooTests testSkipped]' skipped (0.001 seconds).
+Test Case '-[FooTests testBaz]' started.
+/tmp/work/MyApp/Tests/FooTests.swift:58: error: -[FooTests testBaz] : XCTAssertTrue failed
+Test Case '-[FooTests testBaz]' failed (0.005 seconds).
+Test Suite 'FooTests' failed at 2026-12-02 10:00:00.024.
+	 Executed 4 tests, with 2 failures (0 unexpected) in 0.022 (0.024) seconds
+Test Suite 'MyAppTests.xctest' failed at 2026-12-02 10:00:00.025.
+	 Executed 4 tests, with 2 failures (0 unexpected) in 0.022 (0.025) seconds
+Test session results, code coverage, and logs:
+	/tmp/work/DerivedData/Logs/Test/Test-MyApp-2026.12.02.xcresult
+** TEST FAILED **

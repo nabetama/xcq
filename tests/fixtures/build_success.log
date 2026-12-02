@@ -1,0 +1,15 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild build -project MyApp.xcodeproj -scheme MyApp -destination generic/platform=iOS
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+CompileSwift normal arm64 /tmp/work/MyApp/Sources/AppDelegate.swift
+/tmp/work/MyApp/Sources/AppDelegate.swift:18:13: warning: immutable value 'unused' was never used; consider replacing with '_' or removing it
+/tmp/work/MyApp/Sources/AppDelegate.swift:18:13: warning: immutable value 'unused' was never used; consider replacing with '_' or removing it
+/tmp/work/MyApp/Sources/ViewModel.swift:42:9: warning: 'oldAPI()' is deprecated: use newAPI() instead
+Ld /tmp/work/DerivedData/Build/Products/Debug-iphoneos/MyApp.app/MyApp normal (in target 'MyApp' from project 'MyApp')
+Validate /tmp/work/DerivedData/Build/Products/Debug-iphoneos/MyApp.app
+** BUILD SUCCEEDED **
