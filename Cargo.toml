@@ -1,0 +1,20 @@
+[package]
+name = "xcq"
+version = "0.1.0"
+edition = "2024"
+description = "Run xcodebuild, save the full log, and print a concise summary"
+license = "Apache-2.0"
+repository = "https://github.com/nabetama/xcq"
+homepage = "https://github.com/nabetama/xcq"
+readme = "README.md"
+keywords = ["xcodebuild", "xcode", "ios", "cli", "summary"]
+categories = ["command-line-utilities", "development-tools"]
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+clap = { version = "4", features = ["derive"] }
+libc = "0.2"
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+signal-hook = "0.3"
